@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>if(/[?&]d=/.test(location.search))document.documentElement.classList.add("mz-wait")</script><style>.mz-wait body{opacity:0}</style>
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mugi Cake Shop | Celebration Cakes, Mochi Cakes &amp; Designer Cakes in Malaysia</title>
 <meta name="description" content="Mugi Cake Shop: celebration and everyday cakes by local bakers. Matcha Mochi, Chocolate Mousse, Tiramisu Berry, Lemon Cheesecake and custom Designer Cakes. Order on WhatsApp.">
@@ -557,5 +559,17 @@ else if(root.classList.contains('fx')){
   addEventListener('load',()=>ScrollTrigger.refresh());
 }
 </script>
+<script>
+/* Midzone demo personaliser settings: open with ?d=<demo code> to show one prospect's details (see personalize.js) */
+window.MZ_DEMO = {
+  api: "https://midzone-backoffice.pages.dev/api/public/demo",
+  brands: ["Mugi Cake Shop", "Mugi"],
+  logoImgs: "header .logo img, footer .fgrid img",
+  logoTextStyle: "font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.1;color:inherit;white-space:normal;text-align:center",
+  footerInfo: "footer .fgrid > div:first-child",
+  texts: [["#about .grid > div > p.rv", "{name} bakes cakes for celebrations and everyday treats{inArea}. Every cake is made with care, so it looks beautiful and tastes even better. Order on WhatsApp, then pick up or get it delivered."]]
+};
+</script>
+<script src="personalize.js?v=1"></script>
 </body>
 </html>
