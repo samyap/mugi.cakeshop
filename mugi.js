@@ -146,7 +146,6 @@ function initFX() {
       .from('#maskH .wi', { yPercent: 120, rotate: 6, stagger: .03, ease: 'power3.out', duration: .3 }, .72)
       .from('#mask p', { opacity: 0, y: 20, duration: .2 }, .85);
 
-    ScrollTrigger.create({ start: 40, end: 'max', onToggle: self => $('#hdr').classList.toggle('solid', self.isActive) });
 
     // menu: horizontal scroll on vertical scroll; cards pop in; images turn (scrubbed); progress bar
     const track = $('#track'), dist = () => Math.max(0, track.scrollWidth - innerWidth);
@@ -219,5 +218,6 @@ $('#yr').textContent = new Date().getFullYear();
 render();
 sprinkles($('#sprinkles'), { count: innerWidth < 760 ? 40 : 80 });
 confetti = sprinkles($('#confetti'), { count: 0, gravity: true });
+addEventListener('scroll', () => $('#hdr').classList.toggle('solid', !FX || scrollY > 40), { passive: true });
 initFX();
 addEventListener('load', () => FX && ScrollTrigger.refresh());
