@@ -562,7 +562,7 @@ else if(root.classList.contains('fx')){
 <script>
 /* Midzone demo personaliser settings: open with ?d=<demo code> to show one prospect's details (see personalize.js) */
 window.MZ_DEMO = {
-  api: "https://midzone-backoffice.pages.dev/api/public/demo",
+  api: ["https://go.midzone.lifestyle/api/public/demo", "https://midzone-backoffice.pages.dev/api/public/demo"],
   brands: ["Mugi Cake Shop", "Mugi"],
   logoImgs: "header .logo img, footer .fgrid img",
   logoTextStyle: "font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1.1;color:inherit;white-space:normal;text-align:center",
@@ -570,6 +570,6 @@ window.MZ_DEMO = {
   texts: [["#about .grid > div > p.rv", "{name} bakes cakes for celebrations and everyday treats{inArea}. Every cake is made with care, so it looks beautiful and tastes even better. Order on WhatsApp, then pick up or get it delivered."]]
 };
 </script>
-<script src="personalize.js?v=1"></script>
+<script src="personalize.js?v=2"></script>
 </body>
 </html>
