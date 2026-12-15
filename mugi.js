@@ -4,7 +4,7 @@
    pop-in cards and a scrubbed progress bar, chocolate icing that drips with scroll (liquid + shape morph),
    a morphing blob, a sticky "how to order", a mask-reveal photo, parallax gallery columns and a sprinkle burst.
    With "reduce motion" or without GSAP the page stays a normal page. */
-const WA_NUMBER = "60146551155";
+const WA_NUMBER = "601137500551";
 const CAKES = [
  {img:'p1', p:'RM99.90', tag:'new', en:['Matcha Mochi','Smooth matcha cream piped in a swirl, with soft mochi pieces on top.'], ms:['Mochi Matcha','Krim matcha lembut berpusar, dengan kepingan mochi di atas.'], zh:['抹茶麻糬','顺滑抹茶奶油挤成漩涡，铺上软糯麻糬。']},
  {img:'p2', p:'RM99.90', tag:'new', en:['Mango Mochi','Light mango cream with chewy mochi cubes and a sunny mango finish.'], ms:['Mochi Mangga','Krim mangga ringan dengan kiub mochi kenyal dan hiasan mangga.'], zh:['芒果麻糬','轻盈芒果奶油，配Q弹麻糬丁与芒果。']},
